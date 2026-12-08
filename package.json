@@ -1,0 +1,47 @@
+{
+  "name": "@onesay/react-native",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "OneSay React Native SDK: open LiveKit-native TokenSource composition, visitor consent, and hardware pairing",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OneSay-AI/onesay-react-native-sdk.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  },
+  "peerDependencies": {
+    "@livekit/react-native": ">=2.7.0",
+    "@livekit/react-native-webrtc": ">=125.0.0",
+    "livekit-client": ">=2.22.0",
+    "react": ">=18.2.0",
+    "react-native": ">=0.73.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "dependencies": {
+    "@onesay/sdk": "git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.3.1"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "tsc -p tsconfig.json --noEmit false --outDir dist --declaration",
+    "prepublishOnly": "node -e \"console.error('This package is not published to npm.');process.exit(1)\""
+  }
+}
