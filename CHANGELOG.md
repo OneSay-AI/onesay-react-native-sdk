@@ -2,6 +2,13 @@
 
 [English](CHANGELOG.md) | [简体中文](CHANGELOG.zh-CN.md)
 
+## 0.2.0 (preview)
+
+### Changed
+
+- **Upgraded direct `@onesay/sdk` dependency to `v0.4.0`.** Exported `package.json` now pins `@onesay/sdk` to `git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.4.0`, bringing `v0.4.0` capabilities to `createOneSayReactNativeTokenSource` and `OneSayHardwarePairingClient`: optional Production `region` selection (`SDK_REGIONS` `"primary"` / `"cell2"`), authenticated-mode `agent: { mode: "realtime" }` option, Device-mode default `agentProfile: "call"` (replacing `voice.realtime.v1`), `@deprecated` annotations on ignored fetch-level LiveKit agent fields, opt-in Contract Protocols 7 and 8 identities, and removal of client-clock expiry refusals.
+- **Peer dependency requirements unchanged.** `@livekit/react-native >= 2.7.0`, `@livekit/react-native-webrtc >= 125.0.0`, `livekit-client >= 2.22.0`, `react >= 18.2.0`, and `react-native >= 0.73.0`.
+
 ## 0.1.0 (preview)
 
 The initial preview release of OneSay React Native SDK (`@onesay/react-native`). APIs may change during 0.x.

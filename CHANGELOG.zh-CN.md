@@ -2,6 +2,13 @@
 
 [English](CHANGELOG.md) | [简体中文](CHANGELOG.zh-CN.md)
 
+## 0.2.0（预览版）
+
+### 变更
+
+- **将直接依赖`@onesay/sdk`升级至`v0.4.0`**。导出的`package.json`现将`@onesay/sdk`固定为`git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.4.0`，使`createOneSayReactNativeTokenSource`与`OneSayHardwarePairingClient`同步获得`v0.4.0`能力：可选生产环境区域选择（`SDK_REGIONS`的`"primary"`与`"cell2"`）、已登录用户模式`agent: { mode: "realtime" }`选项、设备模式默认使用`agentProfile: "call"`（替代`voice.realtime.v1`）、对忽略的fetch级LiveKit Agent字段标注`@deprecated`、可选接口协议7与协议8标识，以及移除客户端本地时钟过期拒绝。
+- **对等依赖要求保持不变**。仍为`@livekit/react-native >= 2.7.0`、`@livekit/react-native-webrtc >= 125.0.0`、`livekit-client >= 2.22.0`、`react >= 18.2.0`与`react-native >= 0.73.0`。
+
 ## 0.1.0（预览版）
 
 OneSay React Native SDK（`@onesay/react-native`）首个预览版本。0.x期间API可能变化。

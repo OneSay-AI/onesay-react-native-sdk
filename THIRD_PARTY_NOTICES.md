@@ -4,7 +4,7 @@ This SDK's own source is licensed under Apache-2.0; see `LICENSE`. Its source in
 
 | Package | Version | License | Source |
 | --- | --- | --- | --- |
-| `@onesay/sdk` (direct dependency) | v0.3.1 | Apache-2.0 | https://github.com/OneSay-AI/onesay-js-sdk |
+| `@onesay/sdk` (direct dependency) | v0.4.0 | Apache-2.0 | https://github.com/OneSay-AI/onesay-js-sdk |
 | `@livekit/react-native` (peer dependency) | >= 2.7.0 | Apache-2.0 | https://github.com/livekit/client-sdk-react-native |
 | `@livekit/react-native-webrtc` (peer dependency) | >= 125.0.0 | MIT | https://github.com/livekit/react-native-webrtc |
 | `livekit-client` (peer dependency) | >= 2.22.0 | Apache-2.0 | https://github.com/livekit/client-sdk-js |

@@ -1,6 +1,6 @@
 {
   "name": "@onesay/react-native",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "Apache-2.0",
   "description": "OneSay React Native SDK: open LiveKit-native TokenSource composition, visitor consent, and hardware pairing",
   "type": "module",
@@ -37,7 +37,7 @@
     "THIRD_PARTY_NOTICES.md"
   ],
   "dependencies": {
-    "@onesay/sdk": "git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.3.1"
+    "@onesay/sdk": "git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.4.0"
   },
   "scripts": {
     "typecheck": "tsc --noEmit -p tsconfig.json",

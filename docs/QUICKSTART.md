@@ -15,10 +15,10 @@ Connect a React Native or Expo app to a OneSay AI Agent voice call using unmodif
 ## 1. Install dependencies
 
 ```bash
-npm install git+https://github.com/OneSay-AI/onesay-react-native-sdk.git#v0.1.0 @livekit/react-native @livekit/react-native-webrtc livekit-client
+npm install git+https://github.com/OneSay-AI/onesay-react-native-sdk.git#v0.2.0 @livekit/react-native @livekit/react-native-webrtc livekit-client
 ```
 
-`@onesay/sdk` is resolved automatically from `git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.3.1` over HTTPS.
+`@onesay/sdk` is resolved automatically from `git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.4.0` over HTTPS.
 
 ## 2. Register WebRTC globals and manage `AudioSession`
 

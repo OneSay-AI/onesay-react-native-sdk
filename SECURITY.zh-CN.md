@@ -24,7 +24,7 @@
 
 ## 依赖
 
-本SDK依赖`@onesay/sdk`（`git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.3.1`），并由应用提供对等依赖`@livekit/react-native`、`@livekit/react-native-webrtc`、`livekit-client`、`react`与`react-native`，均列于`THIRD_PARTY_NOTICES.md`。应用自身的锁文件记录实际构建版本。如果你认为问题出在某个依赖中，请按上述方式告诉OneSay，也可以向其维护者报告。
+本SDK依赖`@onesay/sdk`（`git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.4.0`），并由应用提供对等依赖`@livekit/react-native`、`@livekit/react-native-webrtc`、`livekit-client`、`react`与`react-native`，均列于`THIRD_PARTY_NOTICES.md`。应用自身的锁文件记录实际构建版本。如果你认为问题出在某个依赖中，请按上述方式告诉OneSay，也可以向其维护者报告。
 
 ## 你的责任
 

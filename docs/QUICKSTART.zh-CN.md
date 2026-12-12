@@ -15,10 +15,10 @@
 ## 1. 安装依赖
 
 ```bash
-npm install git+https://github.com/OneSay-AI/onesay-react-native-sdk.git#v0.1.0 @livekit/react-native @livekit/react-native-webrtc livekit-client
+npm install git+https://github.com/OneSay-AI/onesay-react-native-sdk.git#v0.2.0 @livekit/react-native @livekit/react-native-webrtc livekit-client
 ```
 
-依赖包`@onesay/sdk`会自动通过HTTPS从`git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.3.1`安装。
+依赖包`@onesay/sdk`会自动通过HTTPS从`git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.4.0`安装。
 
 ## 2. 注册WebRTC全局对象并管理`AudioSession`
 

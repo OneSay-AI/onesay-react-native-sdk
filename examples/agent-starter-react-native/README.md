@@ -15,7 +15,7 @@ Minimal React Native voice agent starter modeled directly on `livekit-examples/a
 Install peer dependencies in your React Native or Expo prebuild app:
 
 ```bash
-npm install git+https://github.com/OneSay-AI/onesay-react-native-sdk.git#v0.1.0 @livekit/react-native @livekit/react-native-webrtc livekit-client
+npm install git+https://github.com/OneSay-AI/onesay-react-native-sdk.git#v0.2.0 @livekit/react-native @livekit/react-native-webrtc livekit-client
 ```
 
 Configure standard iOS (`NSMicrophoneUsageDescription`) and Android (`RECORD_AUDIO`, foreground service with `microphone|connectedDevice` on Android 14+) permissions per the upstream `@livekit/react-native` setup guide.
