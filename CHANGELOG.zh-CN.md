@@ -2,6 +2,13 @@
 
 [English](CHANGELOG.md) | [简体中文](CHANGELOG.zh-CN.md)
 
+## 0.3.0（预览版）
+
+### 变更
+
+- **将直接依赖`@onesay/sdk`升级至`v0.5.0`**。导出的`package.json`现将`@onesay/sdk`固定为`git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.5.0`，使搭配`@onesay/sdk`使用`@onesay/react-native`的应用同步获得`v0.5.0`修复：`createConsentRequest`、`getConsentRequest`与`decideConsentRequest`现可在`ConsentClientContext`中接收并遵循`region`，`ERROR_CODES`补充已发布的`sandbox_not_configured`（HTTP 503、不可重试）。
+- **对等依赖要求保持不变**。仍为`@livekit/react-native >= 2.7.0`、`@livekit/react-native-webrtc >= 125.0.0`、`livekit-client >= 2.22.0`、`react >= 18.2.0`与`react-native >= 0.73.0`。
+
 ## 0.2.0（预览版）
 
 ### 变更

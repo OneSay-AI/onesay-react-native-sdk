@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "name": "onesay-react-native-sdk",
-  "version": "v0.2.0",
+  "version": "v0.3.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -15,13 +15,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 2925,
-      "sha256": "bbc3977577d944316b409f11ad5dea0eca47a4f660b109be5150464b53abc32f"
+      "bytes": 3637,
+      "sha256": "ae2f26eb55c58736d5fccdb32f93d448f94107458d9dd7868887cea78e69f455"
     },
     {
       "path": "CHANGELOG.zh-CN.md",
-      "bytes": 2825,
-      "sha256": "db7f9246e6ac7f3ea318679c53b2805884ad48ed0ae7c943c51caf15dc01d44b"
+      "bytes": 3536,
+      "sha256": "55d63b7bd39be65e97fcf72f2742a80b065f563f47ed7d64a1c2fba2d287a442"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -46,27 +46,27 @@
     {
       "path": "README.md",
       "bytes": 7993,
-      "sha256": "1819d457789678a4b605a22957a22257f685a5de20a7038c72758c6ffe1a9767"
+      "sha256": "e6a37101dbc361cfabf0ec68291e0fabeaa51df11da041fe9b3ac11f6b7c62a9"
     },
     {
       "path": "README.zh-CN.md",
       "bytes": 7769,
-      "sha256": "74762192daa908f795c60d6cec9d7e3e5bffc76109f73e4321bb39aaad95d1d6"
+      "sha256": "d5fa66c7ae9f8525b824d4aa4d29c400f886d399b2213143104825fcb8313d1c"
     },
     {
       "path": "SECURITY.md",
       "bytes": 1944,
-      "sha256": "832868cad89d91c68bffeac8f87cbe008dc5b5ae8d3f495c89c328cca5900e18"
+      "sha256": "8de6a63dd2a4cf28c1b7c064e06da84f36543340a1c6088818745df0a6182b42"
     },
     {
       "path": "SECURITY.zh-CN.md",
       "bytes": 1745,
-      "sha256": "413a2f61059cad846b901edd9902ba7f2ed8eac6b9911c6be66755251b9b94c7"
+      "sha256": "4ff7af076295bed40bf6ca14c2beda297ecd6294ea9a9c45f4a41b4ce585dc9a"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
       "bytes": 1148,
-      "sha256": "403f9b5504c451d485c3943b7262cdd6d64f09b7f7d4ec05a0d46daf39e33e6d"
+      "sha256": "b9ec7499660c226147e66f313a99c70f76bc8f0542696457e6eaed080ff8f078"
     },
     {
       "path": "assets/banner-dark-1280.png",
@@ -141,12 +141,12 @@
     {
       "path": "docs/QUICKSTART.md",
       "bytes": 5453,
-      "sha256": "b70aec42ea06eb1abb2da5316c6d3c7d832b4b433181e5e8c3a988890daaba53"
+      "sha256": "05598d3d07a89539c086f4ce3867429a70ea66dfd3a21bf207f577b049ea1f49"
     },
     {
       "path": "docs/QUICKSTART.zh-CN.md",
       "bytes": 5379,
-      "sha256": "98827c70946dc92627a4f9793b24a59b2843b15609ca32a48e0ba8a198d3e39c"
+      "sha256": "bf038cee886f1ce3f20737ab9cb21c5a64c17e2c1ed03d9102c15f2d0bfeecb8"
     },
     {
       "path": "examples/agent-starter-react-native/App.tsx",
@@ -156,12 +156,12 @@
     {
       "path": "examples/agent-starter-react-native/README.md",
       "bytes": 1699,
-      "sha256": "e9fd0909c81ec0cb4bb9a61112abf8f9c68a4ceeb518a6e32bcf8d1319f19f70"
+      "sha256": "eef62f1234cccb8752a09639f263105b42bcc64c6d816fffc6dcbac02a01a5e1"
     },
     {
       "path": "package.json",
       "bytes": 1330,
-      "sha256": "dc7df10ae1d90ab756534da39e6093ea93a471bec977da7c880bfb44cb10d987"
+      "sha256": "188ab3c58f9e13209d1d1b0682ee6624d08f81136f7fa32fa9c2c12d1d16b172"
     },
     {
       "path": "src/consent.ts",

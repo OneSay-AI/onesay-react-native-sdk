@@ -22,7 +22,7 @@
 
 - **React Native 0.73或更高版本**与**React 18.2或更高版本**（兼容标准React Native与Expo prebuild / development build工程）。
 - **上游LiveKit对等依赖（peerDependencies）：** `@livekit/react-native >= 2.7.0`、`@livekit/react-native-webrtc >= 125.0.0`与`livekit-client >= 2.22.0`。
-- **OneSay JavaScript SDK（`@onesay/sdk`）**：`package.json`已直接声明为`git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.4.0`（通过HTTPS拉取，无需npm仓库发布，也无需GitHub SSH密钥）。
+- **OneSay JavaScript SDK（`@onesay/sdk`）**：`package.json`已直接声明为`git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.5.0`（通过HTTPS拉取，无需npm仓库发布，也无需GitHub SSH密钥）。
 - **OneSay账号和项目。** 请从运行时配置传入所在地域的OneSay中枢API `baseUrl`（生产环境默认`https://api.onesay.com/v1`）。实时SFU地址（`serverUrl`）由加入前准入响应动态下发。
 
 ## 安装
@@ -30,7 +30,7 @@
 直接通过HTTPS从GitHub安装本包以及LiveKit React Native对等依赖：
 
 ```bash
-npm install git+https://github.com/OneSay-AI/onesay-react-native-sdk.git#v0.2.0 @livekit/react-native @livekit/react-native-webrtc livekit-client
+npm install git+https://github.com/OneSay-AI/onesay-react-native-sdk.git#v0.3.0 @livekit/react-native @livekit/react-native-webrtc livekit-client
 ```
 
 使用`git+https://`无需配置GitHub SSH密钥（npm简写`github:`通过SSH拉取）。

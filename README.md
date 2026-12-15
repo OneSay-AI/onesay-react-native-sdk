@@ -22,7 +22,7 @@ Add OneSay realtime voice and hardware companion workflows to React Native and E
 
 - **React Native 0.73 or later** and **React 18.2 or later** (compatible with bare React Native and Expo prebuild / development builds).
 - **Upstream LiveKit peer dependencies:** `@livekit/react-native >= 2.7.0`, `@livekit/react-native-webrtc >= 125.0.0`, and `livekit-client >= 2.22.0`.
-- **OneSay JavaScript SDK (`@onesay/sdk`):** Declared automatically in `package.json` as `git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.4.0` over HTTPS (no npm registry publish required and no GitHub SSH key required).
+- **OneSay JavaScript SDK (`@onesay/sdk`):** Declared automatically in `package.json` as `git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.5.0` over HTTPS (no npm registry publish required and no GitHub SSH key required).
 - **OneSay account and project.** Supply the regional OneSay Control API `baseUrl` from runtime configuration (defaulting to `https://api.onesay.com/v1` for Production). Realtime SFU URLs (`serverUrl`) come dynamically from pre-join admission.
 
 ## Installation
@@ -30,7 +30,7 @@ Add OneSay realtime voice and hardware companion workflows to React Native and E
 Install directly from GitHub over HTTPS together with the LiveKit React Native peer dependencies:
 
 ```bash
-npm install git+https://github.com/OneSay-AI/onesay-react-native-sdk.git#v0.2.0 @livekit/react-native @livekit/react-native-webrtc livekit-client
+npm install git+https://github.com/OneSay-AI/onesay-react-native-sdk.git#v0.3.0 @livekit/react-native @livekit/react-native-webrtc livekit-client
 ```
 
 Using `git+https://` avoids requiring a GitHub SSH key (npm's shorter `github:` syntax fetches over SSH).

@@ -24,7 +24,7 @@ During the preview, security fixes go to the latest published version only.
 
 ## Dependencies
 
-This SDK depends on `@onesay/sdk` (`git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.4.0`) and expects the application to provide peer dependencies `@livekit/react-native`, `@livekit/react-native-webrtc`, `livekit-client`, `react`, and `react-native`, listed in `THIRD_PARTY_NOTICES.md`. Your app's lockfile records the exact versions resolved for your build. If you find a problem that you believe lies in a dependency, report it to OneSay as above; you may also report it to its maintainers.
+This SDK depends on `@onesay/sdk` (`git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.5.0`) and expects the application to provide peer dependencies `@livekit/react-native`, `@livekit/react-native-webrtc`, `livekit-client`, `react`, and `react-native`, listed in `THIRD_PARTY_NOTICES.md`. Your app's lockfile records the exact versions resolved for your build. If you find a problem that you believe lies in a dependency, report it to OneSay as above; you may also report it to its maintainers.
 
 ## Your responsibilities
 

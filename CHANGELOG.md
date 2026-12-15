@@ -2,6 +2,13 @@
 
 [English](CHANGELOG.md) | [简体中文](CHANGELOG.zh-CN.md)
 
+## 0.3.0 (preview)
+
+### Changed
+
+- **Upgraded direct `@onesay/sdk` dependency to `v0.5.0`.** Exported `package.json` now pins `@onesay/sdk` to `git+https://github.com/OneSay-AI/onesay-js-sdk.git#v0.5.0`, bringing `v0.5.0` fixes to apps that use `@onesay/react-native` alongside `@onesay/sdk`: `createConsentRequest`, `getConsentRequest`, and `decideConsentRequest` now accept and honor `region` in `ConsentClientContext`, and `ERROR_CODES` includes published `sandbox_not_configured` (HTTP 503, non-retryable).
+- **Peer dependency requirements unchanged.** `@livekit/react-native >= 2.7.0`, `@livekit/react-native-webrtc >= 125.0.0`, `livekit-client >= 2.22.0`, `react >= 18.2.0`, and `react-native >= 0.73.0`.
+
 ## 0.2.0 (preview)
 
 ### Changed
